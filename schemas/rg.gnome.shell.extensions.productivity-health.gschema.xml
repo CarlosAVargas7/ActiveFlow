@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.productivity-health" path="/org/gnome/shell/extensions/productivity-health/">
+    
+    <!-- Configuración de Pomodoro -->
+    <key name="focus-mins" type="i">
+      <default>30</default>
+      <summary>Minutos de enfoque</summary>
+    </key>
+    <key name="short-break-mins" type="i">
+      <default>10</default>
+      <summary>Minutos de descanso corto</summary>
+    </key>
+    <key name="long-break-mins" type="i">
+      <default>15</default>
+      <summary>Minutos de descanso largo</summary>
+    </key>
+    <key name="cycles-per-pomodoro" type="i">
+      <default>3</default>
+      <summary>Ciclos antes de descanso largo</summary>
+    </key>
+    <key name="pomodoros-per-day" type="i">
+      <default>4</default>
+      <summary>Objetivo de pomodoros al día</summary>
+    </key>
+
+    <!-- Configuración de Luz Nocturna (Extension) -->
+    <key name="day-temp-k" type="i">
+      <default>5000</default>
+      <summary>Temperatura de color durante el día</summary>
+    </key>
+    <key name="night-temp-k" type="i">
+      <default>2700</default>
+      <summary>Temperatura de color durante la noche</summary>
+    </key>
+    <key name="night-start-hour" type="i">
+      <default>21</default>
+      <summary>Hora de inicio de luz nocturna</summary>
+    </key>
+    <key name="night-end-hour" type="i">
+      <default>6</default>
+      <summary>Hora de fin de luz nocturna</summary>
+    </key>
+
+    <!-- Comportamiento UI y Preferencias -->
+    <key name="show-break-time-in-bar" type="b">
+      <default>false</default>
+      <summary>Mostrar tiempo en la barra durante el descanso</summary>
+    </key>
+
+    <key name="ui-language" type="s">
+      <default>'es'</default>
+      <summary>Idioma de la interfaz de la extensión</summary>
+    </key>
+
+  </schema>
+</schemalist>
